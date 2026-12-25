@@ -71,6 +71,31 @@ a {
   text-decoration: none;
 }
 
+/* Logos & Icons */
+.logo-img {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-img--footer {
+  filter: brightness(0) invert(1);
+}
+
+.feature-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 /* Header */
 .site-header {
   position: sticky;
@@ -229,6 +254,12 @@ a {
   padding: 0;
 }
 
+.client-logos img {
+  max-height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
 /* Community Cards */
 .cards-grid {
   display: grid;
@@ -243,10 +274,6 @@ a {
   border-radius: var(--radius);
   padding: 2rem 1.75rem;
   text-align: center;
-}
-
-.card img {
-  margin: 0 auto 1rem;
 }
 
 .card h3 {
@@ -348,6 +375,8 @@ a {
 
 .testimonial-logos img {
   max-height: 36px;
+  width: auto;
+  object-fit: contain;
 }
 
 .meet-customers {
@@ -550,6 +579,13 @@ figcaption {
   height: 36px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.12);
+}
+
+.social-links img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
 }
 
 .footer-col h3 {
